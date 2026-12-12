@@ -1,6 +1,7 @@
 # Estudos de Computação em Nuvem
 
 Este diretório reúne meus estudos sobre computação em nuvem, com foco na plataforma AWS.
+(será o ultimo a ser atualizado)
 
 ## Conteúdos
 
