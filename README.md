@@ -8,7 +8,7 @@ estou desenvolvendo meus conhecimentos na área.
 - Redes de computadores
 - Windows Server
 - Linux
-- Computação em nuvem (AWS)
+- Computação em nuvem (AWS) (futuramente)
 
 ## Objetivo profissional
 
