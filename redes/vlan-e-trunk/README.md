@@ -20,3 +20,13 @@ Praticar a criação e configuração de VLANs e links TRUNK entre switches.
 
 ## Arquivos
 O arquivo `.pkt` deste laboratório está disponível neste diretório.
+
+## Evidências do laboratório
+
+### Topologia da rede
+
+![Topologia](./laboratorio-topologia.png.png)
+
+### Verificação dos links TRUNK
+
+![Verificação dos trunks](./verificacao.trunks.png.png)
