@@ -12,12 +12,12 @@ Este diretório reúne meus estudos sobre redes de computadores.
 - VLAN
 - Protocolos de rede
 
-- ## Evidências do laboratório
+## Evidências do laboratório
 
 ### Topologia da rede
 
-![Topologia](imagens/laboratorio-topologia.png)
+![Topologia](./laboratorio-topologia.png)
 
 ### Verificação dos links TRUNK
 
-![Verificação dos trunks](imagens/verificacao-trunks.png)
+![Verificação dos trunks](./verificacao-trunks.png)
